@@ -1,4 +1,4 @@
-import { defineConfig } from "tsup";
+import { defineConfig } from "tsup"
 
 export default defineConfig({
   entry: ["src/index.ts"],
@@ -9,4 +9,4 @@ export default defineConfig({
   external: ["react"],
   // Hooks need to run on the client when used from React Server Component trees.
   banner: { js: '"use client";' },
-});
+})
