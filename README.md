@@ -7,7 +7,14 @@ npm i @brutalez/hooks
 ```
 
 ```tsx
-import { useDebounce, useLocalStorage, useMediaQuery } from "@brutalez/hooks"
+// Import everything from the root
+import { useDebounce, useLocalStorage } from "@brutalez/hooks"
+
+// Import from specific categories
+import { useToggle } from "@brutalez/hooks/state"
+import { useDebounce } from "@brutalez/hooks/timing"
+import { useUnmount } from "@brutalez/hooks/lifecycle"
+import { useMediaQuery } from "@brutalez/hooks/browser"
 ```
 
 - React `>=18` (peer dependency)
@@ -17,6 +24,20 @@ import { useDebounce, useLocalStorage, useMediaQuery } from "@brutalez/hooks"
 - `"use client"` banner included for React Server Components
 
 ## All hooks (32)
+
+## Importing
+
+You can import hooks from the package root or directly from their respective categories.
+
+| Import path                 | Category      |
+| --------------------------- | ------------- |
+| `@brutalez/hooks`           | All hooks     |
+| `@brutalez/hooks/state`     | State         |
+| `@brutalez/hooks/timing`    | Timing        |
+| `@brutalez/hooks/lifecycle` | Lifecycle     |
+| `@brutalez/hooks/browser`   | Browser & DOM |
+
+Both root-level and categorized imports are supported.
 
 ### State
 
@@ -84,7 +105,7 @@ src/
 tests/                tests grouped by theme (+ an SSR test)
 ```
 
-Folders are for maintainers only. Users always import from the package root.
+Each category is available as a public subpath import. The package root remains available and re-exports all hooks.
 
 ## Examples
 
