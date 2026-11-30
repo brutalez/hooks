@@ -2,6 +2,9 @@
   "name": "@brutalez/hooks",
   "version": "0.1.0",
   "description": "Small, SSR-safe, tree-shakeable React hooks. One install, everything included.",
+  "publishConfig": {
+    "access": "public"
+  },
   "keywords": [
     "hooks",
     "react",
