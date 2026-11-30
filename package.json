@@ -2,9 +2,6 @@
   "name": "@brutalez/hooks",
   "version": "0.1.0",
   "description": "Small, SSR-safe, tree-shakeable React hooks. One install, everything included.",
-  "publishConfig": {
-    "access": "public"
-  },
   "keywords": [
     "hooks",
     "react",
@@ -73,6 +70,9 @@
         "default": "./dist/browser/index.cjs"
       }
     }
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build": "tsup",
