@@ -1,7 +1,13 @@
 import { defineConfig } from "tsup"
 
 export default defineConfig({
-  entry: ["src/index.ts"],
+  entry: {
+    index: "src/index.ts",
+    "state/index": "src/state/index.ts",
+    "timing/index": "src/timing/index.ts",
+    "lifecycle/index": "src/lifecycle/index.ts",
+    "browser/index": "src/browser/index.ts",
+  },
   format: ["esm", "cjs"],
   dts: true,
   clean: true,
