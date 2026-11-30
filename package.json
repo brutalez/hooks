@@ -29,6 +29,46 @@
         "types": "./dist/index.d.cts",
         "default": "./dist/index.cjs"
       }
+    },
+    "./state": {
+      "import": {
+        "types": "./dist/state/index.d.ts",
+        "default": "./dist/state/index.js"
+      },
+      "require": {
+        "types": "./dist/state/index.d.cts",
+        "default": "./dist/state/index.cjs"
+      }
+    },
+    "./timing": {
+      "import": {
+        "types": "./dist/timing/index.d.ts",
+        "default": "./dist/timing/index.js"
+      },
+      "require": {
+        "types": "./dist/timing/index.d.cts",
+        "default": "./dist/timing/index.cjs"
+      }
+    },
+    "./lifecycle": {
+      "import": {
+        "types": "./dist/lifecycle/index.d.ts",
+        "default": "./dist/lifecycle/index.js"
+      },
+      "require": {
+        "types": "./dist/lifecycle/index.d.cts",
+        "default": "./dist/lifecycle/index.cjs"
+      }
+    },
+    "./browser": {
+      "import": {
+        "types": "./dist/browser/index.d.ts",
+        "default": "./dist/browser/index.js"
+      },
+      "require": {
+        "types": "./dist/browser/index.d.cts",
+        "default": "./dist/browser/index.cjs"
+      }
     }
   },
   "scripts": {
